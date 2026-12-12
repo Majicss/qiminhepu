@@ -120,4 +120,3 @@ export default {
   font-family: 'MoMoYaShi', sans-serif;
 }
 </style>
-

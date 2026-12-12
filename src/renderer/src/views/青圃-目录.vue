@@ -235,4 +235,3 @@ export default {
   background-color: rgba(67, 9, 9, 0.8);
 }
 </style>
-

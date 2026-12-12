@@ -21,4 +21,3 @@ var electron_vite_config_default = defineConfig({
 export {
   electron_vite_config_default as default
 };
-

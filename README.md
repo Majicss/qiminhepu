@@ -1,20 +1,34 @@
-# 齐民禾谱 (qiminhepu)
+# electron-app
 
-An Electron + Vue application exploring traditional Chinese agricultural knowledge.
+An Electron application with Vue
 
-## Development
+## Recommended IDE Setup
+
+- [VSCode](https://code.visualstudio.com/) + [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) + [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar)
+
+## Project Setup
+
+### Install
 
 ```bash
-npm install
-npm run dev
+$ npm install
 ```
 
-## Desktop builds
+### Development
 
 ```bash
-npm run build:win
-npm run build:mac
-npm run build:linux
+$ npm run dev
 ```
 
-The repository contains the application source files. Large image and font resources, generated installers, and dependency folders were not uploaded. A verified browser build and GitHub Pages demo are not available yet because the current Electron renderer imports those local assets. See [deployment status](docs/DEPLOYMENT.md).
+### Build
+
+```bash
+# For windows
+$ npm run build:win
+
+# For macOS
+$ npm run build:mac
+
+# For Linux
+$ npm run build:linux
+```

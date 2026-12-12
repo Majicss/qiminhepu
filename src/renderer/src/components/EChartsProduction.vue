@@ -213,4 +213,3 @@ export default {
   src: url('@/assets/font/李旭科书法.TTF') format('truetype');
 }
 </style>
-
