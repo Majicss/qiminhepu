@@ -24,8 +24,6 @@ Windows 版安装包（372 MB）：[点这里下载](https://github.com/Majicss/
 
 <img src="images/02-baigu-directory.jpg" width="800" alt="百谷目录">
 
-青圃那一类换了个样子，作物是一张张卡片，从第十七的龙葵排到第二十九的苜蓿。
-
 <img src="images/06-qingpu-directory.jpg" width="800" alt="青圃目录">
 
 ## 每种作物能看到什么
@@ -43,15 +41,9 @@ Windows 版安装包（372 MB）：[点这里下载](https://github.com/Majicss/
 
 有些作物还有用途转化的桑基图，看它最后变成了什么、转化率多少。
 
-图的组合也跟着作物变。比如蒜那一页，右边是用途比例图和主要种类图，左边除了分布图还有生长需求图，温度、土壤的要求写得明明白白。
-
 <img src="images/07-garlic-detail.jpg" width="800" alt="蒜详情页">
 
-再比如紫草，生长周期图、基本信息、用途摆在一页，既能入药又能提取紫色染料。
-
 <img src="images/08-zicao-detail.jpg" width="800" alt="紫草详情页">
-
-梅杏那页多了张种植方式图，嫁接、扦插、直接种植各占多少，旁边还写了白梅、乌梅怎么做。
 
 <img src="images/09-meixing-detail.jpg" width="800" alt="梅杏详情页">
 
