@@ -17,4 +17,4 @@ npm run build:mac
 npm run build:linux
 ```
 
-This repository contains the application source. Generated installers, dependency folders, and large image/font assets are excluded from this source upload. A verified browser build is not available yet; see [deployment status](docs/DEPLOYMENT.md).
+The repository contains the application source files. Large image and font resources, generated installers, and dependency folders were not uploaded. A verified browser build and GitHub Pages demo are not available yet because the current Electron renderer imports those local assets. See [deployment status](docs/DEPLOYMENT.md).
