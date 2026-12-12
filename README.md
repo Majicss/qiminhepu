@@ -10,7 +10,7 @@
 
 ## 演示视频
 
-https://github.com/user-attachments/assets/1a0e9b5a-58e5-4ecf-9ee5-c9ff9d0a5a3c
+https://github.com/user-attachments/assets/79ad0dd3-f505-494f-ab71-6dd97691a976
 
 ## 下载安装
 
