@@ -24,8 +24,6 @@ Windows 版安装包（372 MB）：[点这里下载](https://github.com/Majicss/
 
 <img src="images/02-baigu-directory.jpg" width="800" alt="百谷目录">
 
-<img src="images/06-qingpu-directory.jpg" width="800" alt="青圃目录">
-
 ## 每种作物能看到什么
 
 <img src="images/03-crop-detail.jpg" width="800" alt="小麦详情页">
@@ -37,9 +35,9 @@ Windows 版安装包（372 MB）：[点这里下载](https://github.com/Majicss/
 - **各朝产量图**：北魏、唐、清、现代的相对产量放在一起比
 - **播种时令图**：一年里什么时候播、什么时候收，一眼看清
 
-<img src="images/04-radar-tooltip.jpg" width="800" alt="雷达图与原文依据">
-
 有些作物还有用途转化的桑基图，看它最后变成了什么、转化率多少。
+
+<img src="images/06-qingpu-directory.jpg" width="800" alt="青圃目录">
 
 <img src="images/07-garlic-detail.jpg" width="800" alt="蒜详情页">
 
