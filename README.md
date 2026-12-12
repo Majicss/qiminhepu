@@ -6,6 +6,14 @@
 
 <img src="images/01-homepage.jpg" width="800" alt="齐民禾谱首页">
 
+## 演示视频
+
+
+
+https://github.com/user-attachments/assets/79ad0dd3-f505-494f-ab71-6dd97691a976
+
+
+
 ## 下载安装
 
 Windows 版安装包（372 MB）：[点这里下载](https://github.com/Majicss/qiminhepu/releases/download/v1.0.0/Setup.1.0.0.exe)，双击一键安装，装好之后离线也能用，不用联网。历史版本在 [Releases](https://github.com/Majicss/qiminhepu/releases) 里。
