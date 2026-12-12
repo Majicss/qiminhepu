@@ -55,6 +55,21 @@ Windows 版安装包（372 MB）：[点这里下载](https://github.com/Majicss/
 
 Vue 做界面，ECharts 画图，Electron 打包成桌面版。
 
+## 本地运行与打包
+
+```bash
+# 安装依赖
+npm install
+
+# 本地运行
+npm run dev
+
+# 打包安装包
+npm run build:win    # Windows
+npm run build:mac    # macOS
+npm run build:linux  # Linux
+```
+
 ## 为什么做这个
 
 《齐民要术》在学术界名气很大，但一直没走出古农学和文学爱好者的小圈子。原因不复杂：读不懂、找不到、记不住。齐民禾谱想试一条路，把古籍内容拆成结构化数据，再用图表重新讲一遍——从读文本变成看图，顺便把古代和现代放在一起比：同样的作物，北魏人怎么种、现在种在哪、产量差多少。古籍不该只躺在书架上。
