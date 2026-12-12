@@ -1,34 +1,46 @@
-# electron-app
+# 齐民禾谱 · 古法新知
 
-An Electron application with Vue
+把《齐民要术》里的农作物，做成一本可以点、可以看的图鉴。
 
-## Recommended IDE Setup
+《齐民要术》是北魏贾思勰写的农业百科全书，现存最早、体系最完整的古代农书。问题是它太难读了：文言文、生僻字多，作物知识散在各章里，计量用的还是石、十六两一斤。齐民禾谱把书里的作物一条条整理出来，按原书章节分成百谷、耕稼、林檎、青圃、树艺五类，每种作物一页，左边是作物图和原文，右边是几张可以交互的图。
 
-- [VSCode](https://code.visualstudio.com/) + [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) + [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar)
+<img src="images/01-homepage.jpg" width="800" alt="齐民禾谱首页">
 
-## Project Setup
+## 下载安装
 
-### Install
+Windows 版安装包（372 MB）：[点这里下载](https://github.com/Majicss/qiminhepu/releases/download/v1.0.0/Setup.1.0.0.exe)，双击一键安装，装好之后离线也能用，不用联网。历史版本在 [Releases](https://github.com/Majicss/qiminhepu/releases) 里。
 
-```bash
-$ npm install
-```
+## 怎么逛
 
-### Development
+首页是一幅古画，五个路牌就是五个入口。点进百谷，作物排成一排书脊，黍稷、大豆、小豆、小麦、水稻……点哪本看哪种。
 
-```bash
-$ npm run dev
-```
+<img src="images/02-baigu-directory.jpg" width="800" alt="百谷目录">
 
-### Build
+## 每种作物能看到什么
 
-```bash
-# For windows
-$ npm run build:win
+<img src="images/03-crop-detail.jpg" width="800" alt="小麦详情页">
 
-# For macOS
-$ npm run build:mac
+以小麦为例，详情页右边四张图：
 
-# For Linux
-$ npm run build:linux
-```
+- **规模分布地图**：这种作物现在主要种在哪
+- **指标雷达图**：时令、土壤、灌溉等维度打分，鼠标放上去能看到打分的原文依据
+- **各朝产量图**：北魏、唐、清、现代的相对产量放在一起比
+- **播种时令图**：一年里什么时候播、什么时候收，一眼看清
+
+<img src="images/04-radar-tooltip.jpg" width="800" alt="雷达图与原文依据">
+
+有些作物还有用途转化的桑基图，看它最后变成了什么、转化率多少。
+
+## 数据是怎么来的
+
+作物信息大多来自《齐民要术》原文，人工加 AI 辅助提取，整理成统一的数据结构。雷达图不是拍脑袋打的分：先定一套量化标准，比如时令从“全年可播”到“播种窗口极短”分十档，再对照原文表述逐项打分，每项得分都留了原文依据，图上能查。分布和产量数据查了现代资料，来源不一、单位也乱，做了标准化处理，才好放在同一张图里比。
+
+<img src="images/05-scoring-standard.jpg" width="800" alt="作物量化标准">
+
+## 技术
+
+Vue 做界面，ECharts 画图，Electron 打包成桌面版。
+
+## 为什么做这个
+
+《齐民要术》在学术界名气很大，但一直没走出古农学和文学爱好者的小圈子。原因不复杂：读不懂、找不到、记不住。齐民禾谱想试一条路，把古籍内容拆成结构化数据，再用图表重新讲一遍——从读文本变成看图，顺便把古代和现代放在一起比：同样的作物，北魏人怎么种、现在种在哪、产量差多少。古籍不该只躺在书架上。
